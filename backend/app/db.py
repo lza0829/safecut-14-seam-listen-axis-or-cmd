@@ -58,6 +58,27 @@ CREATE TABLE IF NOT EXISTS events (
   kind TEXT NOT NULL,
   detail TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS reconcile_dial (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  authority TEXT NOT NULL,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS reconcile_ledger (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  axis_id TEXT NOT NULL,
+  authority TEXT NOT NULL,
+  direction TEXT NOT NULL,
+  phase TEXT NOT NULL,
+  target_ids TEXT NOT NULL DEFAULT '[]',
+  before_axis TEXT NOT NULL DEFAULT '{}',
+  before_commands TEXT NOT NULL DEFAULT '[]',
+  after_axis TEXT NOT NULL DEFAULT '{}',
+  after_commands TEXT NOT NULL DEFAULT '[]',
+  aligned INTEGER,
+  note TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  committed_at TEXT
+);
 '''
 
 

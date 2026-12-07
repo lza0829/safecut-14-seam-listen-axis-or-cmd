@@ -35,4 +35,11 @@ export const api = {
   events: () => req("/事记卷"),
   verify: () => req("/安切合缝"),
   health: () => req("/健康"),
+  reconcile: () => req("/对读"),
+  reconcileLedger: () => req("/对读/账"),
+  reconcileDial: () => req("/对读/档"),
+  setReconcileDial: (authority) => req("/对读/档", { method: "POST", body: JSON.stringify({ authority }) }),
+  reconcilePreview: (axisId) => req(`/对读/${encodeURIComponent(axisId)}/预览`, { method: "POST", body: "{}" }),
+  reconcileCommit: (ledgerId) => req("/对读/落账", { method: "POST", body: JSON.stringify({ ledger_id: ledgerId }) }),
+  fixtureBreak: (body) => req("/造裂", { method: "POST", body: JSON.stringify(body) }),
 };

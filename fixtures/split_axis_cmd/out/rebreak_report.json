@@ -1,0 +1,1388 @@
+{
+  "base_url": "http://127.0.0.1:14100",
+  "轴": "J1",
+  "cases": [
+    {
+      "档": "axis",
+      "落账结果": {
+        "结果": "落账未齐",
+        "对齐": false,
+        "对读档": {
+          "authority": "axis",
+          "名称": "以轴为准",
+          "让路": "令让路",
+          "释义": "轴态为权威：空闲轴上的未完令必须被收束",
+          "updated_at": "2026-12-07 10:23:45"
+        },
+        "方向": "令让路",
+        "落账号": 12,
+        "变更": {
+          "收束令": [
+            10,
+            11,
+            12
+          ]
+        },
+        "轴态": {
+          "id": "J1",
+          "name": "肩转",
+          "pos": 0.0,
+          "soft_min": -170.0,
+          "soft_max": 170.0,
+          "vel_limit": 40.0,
+          "state": "idle"
+        },
+        "指令槽": [
+          {
+            "id": 1,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 2,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 3,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 4,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 5,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 6,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 7,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 8,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 9,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 10,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 11,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 12,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 13,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ],
+        "裂口": [
+          {
+            "axis_id": "J1",
+            "axis_name": "肩转",
+            "state": "idle",
+            "open_ids": [
+              13
+            ]
+          }
+        ],
+        "未完令": [
+          {
+            "id": 13,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ],
+        "账": {
+          "id": 12,
+          "axis_id": "J1",
+          "authority": "axis",
+          "direction": "令让路",
+          "phase": "committed_unresolved",
+          "target_ids": "[10, 11, 12]",
+          "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+          "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+          "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+          "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 13, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+          "aligned": 0,
+          "note": "已落账 · 以轴为准 · 令让路 · 再对读仍裂",
+          "created_at": "2026-12-07 10:23:45",
+          "committed_at": "2026-12-07 10:23:46"
+        }
+      },
+      "落账称对齐": false,
+      "实况仍空闲带未完令": true,
+      "飞行造裂": {
+        "结果": "裂口已造",
+        "轴": "J1",
+        "指令号": 13,
+        "轴态": {
+          "id": "J1",
+          "name": "肩转",
+          "pos": 0.0,
+          "soft_min": -170.0,
+          "soft_max": 170.0,
+          "vel_limit": 40.0,
+          "state": "idle"
+        },
+        "未完令": [
+          {
+            "id": 10,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          },
+          {
+            "id": 11,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          },
+          {
+            "id": 12,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          },
+          {
+            "id": 13,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ],
+        "裂口": [
+          {
+            "axis_id": "J1",
+            "axis_name": "肩转",
+            "state": "idle",
+            "open_ids": [
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "对读页": {
+          "对读档": {
+            "authority": "axis",
+            "名称": "以轴为准",
+            "让路": "令让路",
+            "释义": "轴态为权威：空闲轴上的未完令必须被收束",
+            "updated_at": "2026-12-07 10:23:45"
+          },
+          "轴态": [
+            {
+              "id": "J1",
+              "name": "肩转",
+              "pos": 0.0,
+              "soft_min": -170.0,
+              "soft_max": 170.0,
+              "vel_limit": 40.0,
+              "state": "idle"
+            },
+            {
+              "id": "J2",
+              "name": "肘折",
+              "pos": 20.0,
+              "soft_min": -10.0,
+              "soft_max": 140.0,
+              "vel_limit": 35.0,
+              "state": "idle"
+            },
+            {
+              "id": "J3",
+              "name": "腕滚",
+              "pos": 0.0,
+              "soft_min": -180.0,
+              "soft_max": 180.0,
+              "vel_limit": 50.0,
+              "state": "idle"
+            }
+          ],
+          "指令槽": [
+            {
+              "id": 13,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 12,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 11,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 10,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 9,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 8,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 7,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 6,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 5,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 4,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 3,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 2,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 1,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            }
+          ],
+          "未完令": [
+            {
+              "id": 10,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 11,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 12,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 13,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            }
+          ],
+          "裂口": [
+            {
+              "axis_id": "J1",
+              "axis_name": "肩转",
+              "state": "idle",
+              "open_ids": [
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "对齐": false,
+          "近账": [
+            {
+              "id": 12,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committing",
+              "target_ids": "[10, 11, 12]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{}",
+              "after_commands": "[]",
+              "aligned": null,
+              "note": "预览声明 · 以轴为准 · 令让路",
+              "created_at": "2026-12-07 10:23:45",
+              "committed_at": null
+            },
+            {
+              "id": 11,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[10, 11]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:43",
+              "committed_at": "2026-12-07 10:23:44"
+            },
+            {
+              "id": 10,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[10]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:42",
+              "committed_at": "2026-12-07 10:23:43"
+            },
+            {
+              "id": 9,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[9]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:41",
+              "committed_at": "2026-12-07 10:23:41"
+            },
+            {
+              "id": 8,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[6, 7, 8]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:40",
+              "committed_at": "2026-12-07 10:23:40"
+            },
+            {
+              "id": 7,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "preview",
+              "target_ids": "[6, 7, 8]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{}",
+              "after_commands": "[]",
+              "aligned": null,
+              "note": "预览声明 · 以轴为准 · 令让路",
+              "created_at": "2026-12-07 06:41:03",
+              "committed_at": null
+            },
+            {
+              "id": 6,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[6, 7]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:59",
+              "committed_at": "2026-12-07 06:36:00"
+            },
+            {
+              "id": 5,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[5]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:58",
+              "committed_at": "2026-12-07 06:35:59"
+            },
+            {
+              "id": 4,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed_unresolved",
+              "target_ids": "[2, 3, 4]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 0,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读仍裂",
+              "created_at": "2026-12-07 06:35:56",
+              "committed_at": "2026-12-07 06:35:57"
+            },
+            {
+              "id": 3,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[2, 3]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:55",
+              "committed_at": "2026-12-07 06:35:56"
+            },
+            {
+              "id": 2,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[2]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:54",
+              "committed_at": "2026-12-07 06:35:55"
+            },
+            {
+              "id": 1,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[1]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:53",
+              "committed_at": "2026-12-07 06:35:54"
+            }
+          ],
+          "权威说明": "对读只认对读档；种子绿灯、策略旁路、停稳拒发闸都不参与对读。"
+        }
+      },
+      "再对读页": {
+        "对齐": false,
+        "裂口": [
+          {
+            "axis_id": "J1",
+            "axis_name": "肩转",
+            "state": "idle",
+            "open_ids": [
+              13
+            ]
+          }
+        ],
+        "轴态": {
+          "id": "J1",
+          "name": "肩转",
+          "pos": 0.0,
+          "soft_min": -170.0,
+          "soft_max": 170.0,
+          "vel_limit": 40.0,
+          "state": "idle"
+        },
+        "未完令": [
+          {
+            "id": 13,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ]
+      }
+    },
+    {
+      "档": "command",
+      "落账结果": {
+        "结果": "落账完成",
+        "对齐": true,
+        "对读档": {
+          "authority": "command",
+          "名称": "以令为准",
+          "让路": "轴让路",
+          "释义": "指令槽为权威：有未完令的轴不得标空闲",
+          "updated_at": "2026-12-07 10:23:48"
+        },
+        "方向": "轴让路",
+        "落账号": 14,
+        "变更": {
+          "轴态": [
+            "idle",
+            "moving"
+          ],
+          "令保留": true
+        },
+        "轴态": {
+          "id": "J1",
+          "name": "肩转",
+          "pos": 0.0,
+          "soft_min": -170.0,
+          "soft_max": 170.0,
+          "vel_limit": 40.0,
+          "state": "moving"
+        },
+        "指令槽": [
+          {
+            "id": 1,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 2,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 3,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 4,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 5,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 6,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 7,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 8,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 9,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 10,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 11,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 12,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 13,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "aborted",
+            "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+          },
+          {
+            "id": 14,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          },
+          {
+            "id": 15,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ],
+        "裂口": [],
+        "未完令": [
+          {
+            "id": 14,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          },
+          {
+            "id": 15,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ],
+        "账": {
+          "id": 14,
+          "axis_id": "J1",
+          "authority": "command",
+          "direction": "轴让路",
+          "phase": "committed",
+          "target_ids": "[14, 15]",
+          "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+          "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 13, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 14, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+          "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+          "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 13, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 14, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 15, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+          "aligned": 1,
+          "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+          "created_at": "2026-12-07 10:23:48",
+          "committed_at": "2026-12-07 10:23:49"
+        }
+      },
+      "落账称对齐": true,
+      "实况仍空闲带未完令": false,
+      "飞行造裂": {
+        "结果": "裂口已造",
+        "轴": "J1",
+        "指令号": 15,
+        "轴态": {
+          "id": "J1",
+          "name": "肩转",
+          "pos": 0.0,
+          "soft_min": -170.0,
+          "soft_max": 170.0,
+          "vel_limit": 40.0,
+          "state": "idle"
+        },
+        "未完令": [
+          {
+            "id": 14,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          },
+          {
+            "id": 15,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ],
+        "裂口": [
+          {
+            "axis_id": "J1",
+            "axis_name": "肩转",
+            "state": "idle",
+            "open_ids": [
+              14,
+              15
+            ]
+          }
+        ],
+        "对读页": {
+          "对读档": {
+            "authority": "command",
+            "名称": "以令为准",
+            "让路": "轴让路",
+            "释义": "指令槽为权威：有未完令的轴不得标空闲",
+            "updated_at": "2026-12-07 10:23:48"
+          },
+          "轴态": [
+            {
+              "id": "J1",
+              "name": "肩转",
+              "pos": 0.0,
+              "soft_min": -170.0,
+              "soft_max": 170.0,
+              "vel_limit": 40.0,
+              "state": "idle"
+            },
+            {
+              "id": "J2",
+              "name": "肘折",
+              "pos": 20.0,
+              "soft_min": -10.0,
+              "soft_max": 140.0,
+              "vel_limit": 35.0,
+              "state": "idle"
+            },
+            {
+              "id": "J3",
+              "name": "腕滚",
+              "pos": 0.0,
+              "soft_min": -180.0,
+              "soft_max": 180.0,
+              "vel_limit": 50.0,
+              "state": "idle"
+            }
+          ],
+          "指令槽": [
+            {
+              "id": 15,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 14,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 13,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 12,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 11,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 10,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 9,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 8,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 7,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 6,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 5,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 4,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 3,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 2,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            },
+            {
+              "id": 1,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "aborted",
+              "note": "造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）"
+            }
+          ],
+          "未完令": [
+            {
+              "id": 14,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            },
+            {
+              "id": 15,
+              "axis_id": "J1",
+              "kind": "jog",
+              "target": 0.0,
+              "speed": 40.0,
+              "status": "running",
+              "note": "造裂件 · 在途令未收而轴已报空闲"
+            }
+          ],
+          "裂口": [
+            {
+              "axis_id": "J1",
+              "axis_name": "肩转",
+              "state": "idle",
+              "open_ids": [
+                14,
+                15
+              ]
+            }
+          ],
+          "对齐": false,
+          "近账": [
+            {
+              "id": 14,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committing",
+              "target_ids": "[14]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 13, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 14, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{}",
+              "after_commands": "[]",
+              "aligned": null,
+              "note": "预览声明 · 以令为准 · 轴让路",
+              "created_at": "2026-12-07 10:23:48",
+              "committed_at": null
+            },
+            {
+              "id": 13,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[13]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 13, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 13, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:46",
+              "committed_at": "2026-12-07 10:23:47"
+            },
+            {
+              "id": 12,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed_unresolved",
+              "target_ids": "[10, 11, 12]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 12, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 13, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 0,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读仍裂",
+              "created_at": "2026-12-07 10:23:45",
+              "committed_at": "2026-12-07 10:23:46"
+            },
+            {
+              "id": 11,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[10, 11]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 11, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:43",
+              "committed_at": "2026-12-07 10:23:44"
+            },
+            {
+              "id": 10,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[10]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 10, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:42",
+              "committed_at": "2026-12-07 10:23:43"
+            },
+            {
+              "id": 9,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[9]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 9, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:41",
+              "committed_at": "2026-12-07 10:23:41"
+            },
+            {
+              "id": 8,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[6, 7, 8]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 10:23:40",
+              "committed_at": "2026-12-07 10:23:40"
+            },
+            {
+              "id": 7,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "preview",
+              "target_ids": "[6, 7, 8]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 8, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{}",
+              "after_commands": "[]",
+              "aligned": null,
+              "note": "预览声明 · 以轴为准 · 令让路",
+              "created_at": "2026-12-07 06:41:03",
+              "committed_at": null
+            },
+            {
+              "id": 6,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[6, 7]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 6, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 7, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:59",
+              "committed_at": "2026-12-07 06:36:00"
+            },
+            {
+              "id": 5,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed",
+              "target_ids": "[5]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:58",
+              "committed_at": "2026-12-07 06:35:59"
+            },
+            {
+              "id": 4,
+              "axis_id": "J1",
+              "authority": "axis",
+              "direction": "令让路",
+              "phase": "committed_unresolved",
+              "target_ids": "[2, 3, 4]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 4, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 5, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 0,
+              "note": "已落账 · 以轴为准 · 令让路 · 再对读仍裂",
+              "created_at": "2026-12-07 06:35:56",
+              "committed_at": "2026-12-07 06:35:57"
+            },
+            {
+              "id": 3,
+              "axis_id": "J1",
+              "authority": "command",
+              "direction": "轴让路",
+              "phase": "committed",
+              "target_ids": "[2, 3]",
+              "before_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"idle\"}",
+              "before_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "after_axis": "{\"id\": \"J1\", \"name\": \"肩转\", \"pos\": 0.0, \"soft_min\": -170.0, \"soft_max\": 170.0, \"vel_limit\": 40.0, \"state\": \"moving\"}",
+              "after_commands": "[{\"id\": 1, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"aborted\", \"note\": \"造裂件 · 在途令未收而轴已报空闲 · 对读收束 · 令让路（轴保持空闲）\"}, {\"id\": 2, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}, {\"id\": 3, \"axis_id\": \"J1\", \"kind\": \"jog\", \"target\": 0.0, \"speed\": 40.0, \"status\": \"running\", \"note\": \"造裂件 · 在途令未收而轴已报空闲\"}]",
+              "aligned": 1,
+              "note": "已落账 · 以令为准 · 轴让路 · 再对读已齐",
+              "created_at": "2026-12-07 06:35:55",
+              "committed_at": "2026-12-07 06:35:56"
+            }
+          ],
+          "权威说明": "对读只认对读档；种子绿灯、策略旁路、停稳拒发闸都不参与对读。"
+        }
+      },
+      "再对读页": {
+        "对齐": true,
+        "裂口": [],
+        "轴态": {
+          "id": "J1",
+          "name": "肩转",
+          "pos": 0.0,
+          "soft_min": -170.0,
+          "soft_max": 170.0,
+          "vel_limit": 40.0,
+          "state": "moving"
+        },
+        "未完令": [
+          {
+            "id": 14,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          },
+          {
+            "id": 15,
+            "axis_id": "J1",
+            "kind": "jog",
+            "target": 0.0,
+            "speed": 40.0,
+            "status": "running",
+            "note": "造裂件 · 在途令未收而轴已报空闲"
+          }
+        ]
+      }
+    }
+  ],
+  "ok": true,
+  "退出码": 0
+}

@@ -1,6 +1,7 @@
 from __future__ import annotations
 from fastapi import APIRouter, Body
 from app.services import motion as m
+from app.services import reconcile as recon
 
 router = APIRouter()
 
@@ -103,3 +104,46 @@ def events():
 @router.get("/安切合缝")
 def verify():
     return m.verify()
+
+
+# —— 对读页：只认对读档，两拍（预览/落账）——
+@router.get("/对读")
+def reconcile_page():
+    return recon.page()
+
+
+@router.get("/对读/账")
+def reconcile_ledger():
+    return recon.ledger()
+
+
+@router.get("/对读/档")
+def reconcile_dial_get():
+    return recon.get_dial()
+
+
+@router.post("/对读/档")
+def reconcile_dial_set(body: dict = Body(...)):
+    return recon.set_dial(str(body.get("authority", "axis")))
+
+
+@router.post("/对读/{axis_id}/预览")
+def reconcile_preview(axis_id: str):
+    try:
+        return recon.preview(axis_id)
+    except ValueError as exc:
+        return {"结果": "失败", "说明": str(exc)}
+
+
+@router.post("/对读/落账")
+def reconcile_commit(body: dict = Body(...)):
+    try:
+        return recon.commit(int(body["ledger_id"]))
+    except (KeyError, TypeError, ValueError):
+        return {"结果": "失败", "说明": "落账须给预览号 ledger_id"}
+
+
+# —— 造裂件专用入口：只用产品自身的指令槽/轴态两列复现裂口 ——
+@router.post("/造裂")
+def fixture_break(body: dict = Body(...)):
+    return recon.inject_split(str(body.get("axis_id", "J1")), body.get("target"))

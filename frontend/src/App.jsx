@@ -12,6 +12,7 @@ import Recover from "./pages/Recover";
 import AxisState from "./pages/AxisState";
 import Events from "./pages/Events";
 import Verify from "./pages/Verify";
+import Reconcile from "./pages/Reconcile";
 
 const links = [
   ["/", "轴册"],
@@ -26,6 +27,7 @@ const links = [
   ["/state", "轴态灯"],
   ["/events", "事记卷"],
   ["/verify", "安切合缝"],
+  ["/reconcile", "对读页"],
 ];
 
 export default function App() {
@@ -59,6 +61,7 @@ export default function App() {
           <Route path="/state" element={<AxisState />} />
           <Route path="/events" element={<Events />} />
           <Route path="/verify" element={<Verify />} />
+          <Route path="/reconcile" element={<Reconcile />} />
         </Routes>
       </main>
     </div>
